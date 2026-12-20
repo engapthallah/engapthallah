@@ -1,6 +1,6 @@
 # 👨‍💻 ABDALLAH MAHMOUD YUSUF
 
-\<!-- Animated Typing -->
+\<!-- Animated Typing -_->
 
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D7FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Secure+Web+Developer;Ethical+Hacking+Enthusiast;Building+%26+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=39D7FF\&center=true\&vCenter=true\&width=650\&lines=Software+Engineer;Secure+Web+Developer;Ethical+Hacking+Enthusiast;Building+%26+Learning+Every+Day)" alt="Typing SVG" />
